@@ -1,0 +1,16 @@
+{
+  "name": "Role & Roll — Community Port",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "Unofficial tabletop companion: R&R character sheets, exploding d6 and shared rolls.",
+  "author": "Original: BGN Squad & Nephele Interactive",
+  "icon": "/icon.svg",
+  "action": {
+    "title": "Role & Roll",
+    "icon": "/icon.svg",
+    "popover": "/index.html",
+    "height": 720,
+    "width": 540
+  },
+  "background_url": "/background.html"
+}
