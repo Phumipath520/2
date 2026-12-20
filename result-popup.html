@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
+<title>Role &amp; Roll | ผลการทอย</title><link href="./style.css?v=1.1.0" rel="stylesheet">
+<style>
+body{margin:0;background:var(--panel);min-height:100vh;color:var(--txt)}
+.rr-popup{padding:12px 14px;display:grid;gap:7px;box-sizing:border-box}
+.popup-head{display:flex;align-items:center;gap:7px;justify-content:space-between}
+.popup-head strong{font-size:13px;color:var(--accent);letter-spacing:.4px}
+.popup-close{font-size:17px;padding:0 7px;line-height:23px}
+#name{font-size:15px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#label{font-size:12px;line-height:1.35;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.popup-score{display:grid;grid-template-columns:1.5fr 1fr;gap:6px;border-block:1px solid var(--line);padding:6px 0;align-items:center}
+.popup-score strong{font-size:34px;line-height:1;color:var(--good);font-variant-numeric:tabular-nums}
+.popup-score div:last-child strong{font-size:27px;color:var(--accent)}
+.popup-score small{padding-left:4px}
+#dice{display:flex;gap:4px;align-items:center;flex-wrap:wrap;max-height:55px;overflow:auto}
+.popup-die{font-size:11px;display:inline-grid;place-items:center;border-radius:4px;width:23px;height:23px;font-weight:650;border:1px solid var(--line);background:var(--bg)}
+.popup-die.dot{color:#172c23;background:var(--good)}
+.popup-die.R{color:#30200b;background:#e7bb65}
+.popup-die.plus{color:var(--good)}.popup-die.minus{color:var(--bad)}
+.popup-die.cancelled{text-decoration:line-through;opacity:.45}
+.popup-foot{font-size:11px;color:var(--muted);display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap}
+#initiative{font-size:11px;color:var(--accent)}
+</style></head><body><main class="rr-popup">
+<div class="popup-head"><strong>Role &amp; Roll · ผลการทอย</strong><button class="popup-close ghost" id="close" aria-label="ปิด">×</button></div>
+<div><div id="name"></div><div id="label"></div></div>
+<div class="popup-score"><div><strong id="successes">—</strong><small>สำเร็จ</small></div><div><strong id="criticals">—</strong><small>R</small></div></div>
+<div id="dice" aria-label="ลูกเต๋า"></div>
+<div class="popup-foot"><span id="bonus"></span><span id="engine"></span></div>
+<div id="initiative" hidden></div>
+</main><script type="module" src="./result-popup.js?v=1.1.0"></script></body></html>

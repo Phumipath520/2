@@ -1,0 +1,16 @@
+{
+  "name": "Role & Roll — Community Port",
+  "version": "1.1.0",
+  "manifest_version": 1,
+  "description": "Unofficial Role & Roll: character sheets, Dice+ 3D integration, exploding d6 and results.",
+  "author": "Original: BGN Squad & Nephele Interactive",
+  "icon": "/2/icon.svg?v=1.1.0",
+  "action": {
+    "title": "Role & Roll",
+    "icon": "/2/icon.svg?v=1.1.0",
+    "popover": "/2/index.html?v=1.1.0",
+    "height": 720,
+    "width": 540
+  },
+  "background_url": "/2/background.html?v=1.1.0"
+}
